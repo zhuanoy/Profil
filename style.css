@@ -1,0 +1,165 @@
+body {
+    background-color: white;
+}
+    /* style in profil */
+.foto-profil{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+
+.container-profil {   
+        display: flex;
+        align-items: center;
+        gap: 15px;
+}
+
+.ul-profil {
+    list-style-type: none;
+}
+
+.li-profil {
+     font-size: 18px;
+     font-weight: bold;
+}
+
+/* div judul mulai */
+
+
+.container-judul {
+  margin-top: 20px;
+}
+ 
+/* navbar mulai */
+
+.container-navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+ 
+
+/* SUSUN SEMUA SOSMED KE BAWAH */
+.container-navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* SETIAP BARIS SOSMED */
+.container-Ig,
+.container-YT,
+.container-Tiktok {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* HILANGKAN TITIK LIST */
+.ul-ig,
+.ul-yt,
+.ul-tiktok {
+  list-style: none;
+}
+
+/* IKON SOSMED */
+.foto-ig,
+.foto-yt,
+.foto-tiktok {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* TEKS SOSMED 20px */
+.li-intagram,
+.li-yt,
+.li-tiktok {
+  font-size: 20px;
+}
+
+.container-Ig,
+.container-YT,
+.container-Tiktok {
+  display: flex;
+  align-items: center;
+
+  background-color: #1f1f1f;
+  padding: 15px;
+  border-radius: 12px;
+
+  margin-bottom: 15px;
+}
+
+.foto-ig,
+.foto-yt,
+.foto-tiktok {
+  width: 40px;
+  height: 40px;
+  margin-right: 15px;
+}
+
+.li-intagram,
+.li-yt,
+.li-tiktok {
+  font-size: 20px;
+  list-style: none;
+  color: white;
+}
+
+
+
+ /* footer */
+ .container-footer {
+  text-align: center;
+  margin-top: 40px;
+}
+ /* pembungkus */
+
+ .wrapper {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+
+body {
+  background-color: #0b1220;
+  color: white;
+}
+
+.container-Ig,
+.container-YT,
+.container-Tiktok {
+  background-color: #121a2f;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.container-profil {
+  background-color: #294385;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.li-intagram,
+.li-yt,
+.li-tiktok {
+  font-size: 20px;
+  color: white;
+}
+
+.container-Ig:hover,
+.container-YT:hover,
+.container-Tiktok:hover {
+  background-color: #1a2540;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: #ffff;
+}
